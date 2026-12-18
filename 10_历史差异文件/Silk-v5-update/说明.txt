@@ -1,0 +1,1 @@
+保留三段原始视频及两段合成素材。使用 Windows、Python、Pillow 和 imageio-ffmpeg，在解压目录运行 python finish5.py 重新生成全片。检查脚本另需 opencv-python。

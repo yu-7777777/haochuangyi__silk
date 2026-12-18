@@ -1,0 +1,1 @@
+Windows / Python 3.8 / numpy scipy pillow opencv-python imageio-ffmpeg. Run python silk_final.py in the extracted folder. The narration WAVs and score are included. To regenerate narration, run voice_local.ps1 then voice_short.ps1 using Microsoft Huihui. Original animation clip included for editing. The remaining character scenes are illustrated stills with programmatic effects.
