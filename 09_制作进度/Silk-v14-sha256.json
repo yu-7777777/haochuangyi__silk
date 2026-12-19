@@ -1,0 +1,18 @@
+{
+  "04_成片版本/Silk-v14-final.mp4": {
+    "size": 366499341,
+    "sha256": "271250873c8ce029185e5e757689424df8172c274a34b81f494846d78469964d"
+  },
+  "04_成片版本/Silk-v14-market.mp4": {
+    "size": 32531744,
+    "sha256": "85777316ad3a80528ead80ad481d16367fb8bed5850af6ede4bf05a6f065fe9a"
+  },
+  "06_字幕文稿/Silk-v14.srt": {
+    "size": 4727,
+    "sha256": "da62b1cc6a343a4103fb420dd04d35f0f2d38009fa196ab4233ba4628346ac7b"
+  },
+  "07_制作脚本/Silk-v14-project.zip": {
+    "size": 1617820254,
+    "sha256": "15661ffe7c3c8803d43b611e954f6b07891b433d11c20c67e53dcd2a05677fb3"
+  }
+}
