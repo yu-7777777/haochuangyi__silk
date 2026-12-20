@@ -1,0 +1,14 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Chinese,SimSun,40,&H00E4EBEE,&H00E4EBEE,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,60,60,52,1
+Style: English,Georgia,27,&H00E4EBEE,&H00E4EBEE,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,60,60,14,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:28.85,0:00:33.14,Chinese,,0,0,0,,听见窗外的驼铃，阿绫停下了手里的活。
+Dialogue: 0,0:00:28.85,0:00:33.14,English,,0,0,0,,Caravan bells sounded outside. A-Ling set down her shuttle.
+Dialogue: 0,0:01:24.02,0:01:27.16,Chinese,,0,0,0,,她取来蓝线，在对面织了一只朝东看的鸟。
+Dialogue: 0,0:01:24.02,0:01:27.16,English,,0,0,0,,With blue thread, she wove a second bird facing east.
