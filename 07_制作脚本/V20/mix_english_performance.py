@@ -80,7 +80,12 @@ def assemble(args, stems):
             ceiling = min(ceiling, 33.24)
         right = min(cue.end + 0.42, ceiling - 0.16)
         generated = args.ryan / f"ryan-{cue.number:02}.wav"
+        untouched, _, _ = mixer.trim_leading_and_trailing(mixer.decode(generated, 1))
+        if len(untouched) / rate > 1.12 * (right - cue.start) and cue.number != 6:
+            # Use a nearby quiet gap for a long performance instead of rushing the words.
+            right = min(cue.end + 1.05, ceiling - 0.18)
         samples, speed = mixer.fit_voice(generated, right - cue.start)
+        print(f"Cue {cue.number:02}: atempo={speed:.3f}", flush=True)
         start = round(cue.start * rate)
         stop = start + len(samples)
         speech[start:stop] += samples
@@ -113,5 +118,6 @@ if __name__ == "__main__":
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     assemble(args, get_stems(args.project, args.output / "v14-stems"))
+
 
 
